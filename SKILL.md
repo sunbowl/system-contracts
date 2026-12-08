@@ -186,7 +186,17 @@ folders to ignore:
    `contracts.sh status`.
 3. Read the drafts in `.contracts/proposed/` against their cited evidence. Do not confirm any
    of them — confirmation is a human decision.
-4. **Finish with the contracts TLDR**, and nothing after it:
+4. **Report one line**, in the same ✅/⚠️ style as `necro status`, and nothing more about contracts:
+
+```
+✅ Contracts: 3 live, 7 fields protected, no drift
+⚠️ Contracts: none confirmed, 12 drafts awaiting review (auto-apply blocked)
+⚠️ Contracts: drift: quote.totalCents no longer resolves (auto-apply blocked)
+```
+
+   Print the full TLDR below **only when the user asks** ("contracts TLDR", "show the drafts",
+   "what's proposed"), or when "establish rules / contracts" or "protect decisions" was the
+   request itself:
 
 ```
 ## Contracts TLDR — <project>
